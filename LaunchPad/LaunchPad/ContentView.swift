@@ -1,5 +1,6 @@
 import SwiftUI
 import PhotosUI
+import Combine
 
 struct AppShortcut: Identifiable, Codable, Equatable {
     var id = UUID()
